@@ -10,9 +10,7 @@
 食用後會獲得一些正面效果，但有副作用
 
 ### 偵查羅盤
-<img align="right" src="" height="200" width="200">
-
----
+<img align="left" src="" height="200" width="200">
 
 ### 銅鎬
 合成後會自帶效率IV的鎬子
